@@ -1,4 +1,3 @@
-## Integrantes 👥
 - [Aylen Gil](https://github.com/Loreaylen)
 - [Yanina Unrein](https://github.com/Yanina-Unrein)
 - [Florencia Ríos](https://github.com/FlorenciaItati)
