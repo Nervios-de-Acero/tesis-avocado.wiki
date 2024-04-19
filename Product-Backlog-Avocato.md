@@ -12,7 +12,7 @@ Criterios de aceptación:
 * * Una página dedicada al Product Backlog.
 * * Páginas específicas para cada ceremonia Scrum (Sprint Planning, Sprint Review, Sprint Retrospective) que contengan detalles sobre la planificación, revisión y retroalimentación de cada sprint.
 * * Páginas dedicadas al registro diario (daily) de cada miembro del equipo.
-* Una página para comunicar avisos importantes.
+* * Una página para comunicar avisos importantes.
 * Incluir diagramas pertinentes y actualizados que se utilizarán tanto para el desarrollo de la aplicación web como para la mejora de la aplicación móvil.
 
 
