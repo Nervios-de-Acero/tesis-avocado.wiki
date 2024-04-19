@@ -1,0 +1,9 @@
+## Integrantes 👥
+- [Aylen Gil](https://github.com/Loreaylen)
+- [Yanina Unrein](https://github.com/Yanina-Unrein)
+- [Florencia Ríos](https://github.com/FlorenciaItati)
+- [Uriel Díaz](https://github.com/Uriel-98)
+- [Hernán Torres](https://github.com/HernanRT)
+- [Gastón Scattarella](https://github.com/GastonSca)
+- [Tayhana Villarreal](https://github.com/TayVillarreal)
+- [Uriel Rochetti](https://github.com/RochettiUriel)
