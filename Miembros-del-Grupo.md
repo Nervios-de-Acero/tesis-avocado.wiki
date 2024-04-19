@@ -1,4 +1,4 @@
-- [Aylen Gil](https://github.com/Loreaylen)
+- [Aylen Gil](https://github.com/Loreaylen) (Scrum Master)
 - [Yanina Unrein](https://github.com/Yanina-Unrein)
 - [Florencia Ríos](https://github.com/FlorenciaItati)
 - [Uriel Díaz](https://github.com/Uriel-98)
