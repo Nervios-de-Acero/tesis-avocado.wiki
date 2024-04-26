@@ -1,35 +1,94 @@
-Trabajamos mayormente en grupo.
-
 # SPRINT 0
+<details>
+  <summary>Semana 1</summary>
 
-Fecha: 15/04/2023
-Tareas Realizadas:
-* Reunión inicial para formar el grupo de desarrollo.
-* Creación del repositorio para el proyecto de la aplicación Avocado.
-* Incorporación de labels en el repositorio para organizar tareas y problemas.
-* Configuración del tablero Kanban en GitHub para el seguimiento visual de las tareas.
-* Actualización de Node.js y Angular, dichas herramientas se utilizarán en el desarrollo de nuestra app web.
-* Establecimiento del primer milestone para marcar objetivos clave.
-* División de las tareas a realizar durante este primer sprint.
+ <details>
+   <summary>Fecha: 15/04/2024</summary>
+
+    Tipo de reunión: Sprint Planning
+
+    Temas tratados:
+    * Se dividieron las tareas de documentación y modificación del backend entre los miembros del equipo para crear en kanban
+    * Se realizó un repaso de las funcionalidades actuales de la aplicación mobile
+    * Se establecieron los criterios para crear las historias de usuario y tareas
+    * Se repasaron las tareas realizadas hasta el momento
+
+    Pasos a seguir:
+    * Crear tareas, historias de usuario y épicas correspondientes por persona
+    * Asignarse y resolver las tareas pertinentes
+    * Reunirse para repasar el código del backend y la base de datos
+    * Explicar cómo conectarse a la BD remota y cómo instalar el CLI de Vercel para hacer el deploy del backend
+  </details>
+
+  <details>
+    <summary>Fecha: 16/04/2024</summary>
+    Temas tratados:
+
+    * Se realizó un repaso del backend para identificar los endpoints existentes
+    * Se definieron cambios y modificaciones tanto en lógica como en estructura de las response
+    * Se sugirió seguir las convenciones de [Json Api](https://jsonapi.org/format/#conventions) para las respuestas
+    * Se creó la organización [Nervios de Acero](https://github.com/Nervios-de-Acero) y se movió el repo “tesis-avocado”
+    al mismo
+
+    Pasos a seguir:
+
+    * Crear los repositorios dentro de la organización para alojar web, mobile y backend. Ponerles “tesis-avocado” al
+    principio a todos
+    * Crear las tareas pendientes para los endpoints y pasar las notas de modificación a las mismas
+  </details>
 
 
-Observaciones:
-* Se han establecido las bases para el proyecto y se han organizado las herramientas y el flujo de trabajo para el equipo.
+  <details>
+    <summary>Fecha: 17/04/2024</summary>
+  </details>
 
+  <details>
+    <summary>Fecha: 18/04/2024</summary>
+  </details>
 
-Bloqueantes:
-* Ninguno identificado hasta el momento.
-_____________________________________
+  <details>
+    <summary>Fecha: 19/04/2024</summary>
+  </details>
+</details>
+<details>
+  <summary>Semana 2</summary>
 
-Fecha: 16/04/2023
-Tareas Realizadas:
-* Revisión del backend y Base de Datos que fueron implementados en la versión mobile de nuestra app, serán implementados en la versión web.
-* Establecimiento de estándar a utilizar en la codificación del Backend.
-* Determinación de correcciones a efectuar tanto en el Backend como en la Base de Datos.
+  <details>
+    <summary>Fecha: 22/04/2024</summary>
+  </details>
 
-Observaciones:
-* Se han establecido las herramientas a utilizar en el desarrollo de nuestra app tanto en su versión mobile como web.
+  <details>
+    <summary>Fecha: 23/04/2024</summary>
+  </details>
 
+  <details>
+    <summary>Fecha: 24/04/2024</summary>
+    Temas tratados:
 
-Bloqueantes:
-* Ninguno identificado hasta el momento.
+    * Se reunió al grupo para resolver un problema del repositorio en el cual no aparecía la carpeta de Backend.
+    * Los participantes realizaron la configuración de la conexión con la base de datos remota y la configuración de
+    vercel para el backend.
+
+    Pasos a seguir:
+
+    * Reunir al resto del equipo para que repliquen la configuración de los accesos.
+    * Realizar las tareas de mejora del backend.
+
+  </details>
+
+  <details>
+    <summary>Fecha: 25/04/2024</summary>
+  </details>
+
+  <details>
+    <summary>Fecha: 26/04/2024</summary>
+  </details>
+
+  <details>
+    <summary>Fecha: 27/04/2024</summary>
+  </details>
+
+  <details>
+    <summary>Fecha: 28/04/2024</summary>
+  </details>
+</details>
