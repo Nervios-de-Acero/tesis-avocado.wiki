@@ -84,6 +84,17 @@ Bloqueantes Generales:
 </details>
 <details>
   <summary>Semana 2</summary>
+<details>
+    <summary>Fecha: 20/04/2024</summary>
+
+- Los miembros del equipo realizaron la evidencia de tecnología y desarrollo
+
+Bloqueantes:
+- Algunos miembros viajaron
+- Falta de tiempo
+- Tiempo de estudio
+
+ </details>
 
   <details>
     <summary>Fecha: 22/04/2024</summary>
