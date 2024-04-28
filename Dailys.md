@@ -109,6 +109,12 @@ Bloqueantes Generales:
 
   <details>
     <summary>Fecha: 23/04/2024</summary>
+Tareas generales desarrolladas en el día:
+- Sin avances significativos
+
+
+Bloqueantes Generales:
+- Falta de tiempo y otras responsabilidades.
   </details>
 
   <details>
