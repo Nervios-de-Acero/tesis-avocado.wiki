@@ -59,6 +59,16 @@ Bloqueantes:
 
   <details>
     <summary>Fecha: 18/04/2024</summary>
+Tareas generales desarrolladas en el día:
+- Desarrollo de la Wiki completa.
+- Corrección y actualización de diagramas.
+- Corrección IEE830.
+- Desarrollo de Issues por parte de varios integrantes del grupo.
+- Reunión con algunos miembros del equipo dev, se debatio posibles opciones para la parte del ecommerce.
+
+
+Bloqueantes Generales:
+- Falta de tiempo y agotamiento del equipo. 
   </details>
 
   <details>
