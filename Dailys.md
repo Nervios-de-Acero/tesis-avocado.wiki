@@ -138,6 +138,16 @@ Bloqueantes Generales:
 
   <details>
     <summary>Fecha: 26/04/2024</summary>
+Tareas generales desarrolladas en el día:
+- Reunión para repasar y aclarar temas relacionados con el código de Backend.
+- Estandarización en el Backend.
+- Modificaciones en la Base de Datos.
+
+
+Bloqueantes Generales:
+- Falta de tiempo.
+- Dia de clases.
+- Agotamiento
   </details>
 
   <details>
