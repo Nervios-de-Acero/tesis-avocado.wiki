@@ -134,10 +134,11 @@ Bloqueantes Generales:
 
   <details>
     <summary>Fecha: 25/04/2024</summary>
-- Configuración de la base de datos remota y de backend.
-- Creación de tablas y procedimientos almacenados.
-- Implementación de JWT.
-- Estandarización de endpoints asignados.
+
+* Configuración de la base de datos remota y de backend
+* Creación de tablas y procedimientos almacenados
+* Implementación de JWT
+* Estandarización de endpoints asignados
 
 Bloqueantes:
 - Adaptación a la lógica del backend.
