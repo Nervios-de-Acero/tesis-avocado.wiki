@@ -149,23 +149,38 @@ Bloqueantes:
 
   <details>
     <summary>Fecha: 26/04/2024</summary>
+
 Tareas generales desarrolladas en el día:
 - Reunión para repasar y aclarar temas relacionados con el código de Backend.
 - Estandarización en el Backend.
 - Modificaciones en la Base de Datos.
 
-
 Bloqueantes Generales:
-- Falta de tiempo.
+- Falta de tiempo y agotamiento.
 - Dia de clases.
-- Agotamiento
   </details>
 
   <details>
     <summary>Fecha: 27/04/2024</summary>
+
+Tareas generales desarrolladas en el día:
+- Se realizaron configuraciones en la BD.
+- Se realizaron actualizaciones y estandarizaciones de los endpoints.
+- Se implemento TWS, validación con token y su decodificación.
+- Se concluyeron algunas reviews asignadas.
+- Actualización en IEE 830 (se utiliza para app mobile y web). 
+- Modificaciones en diagramas contemplando los cambios de la BD.
+- Se desarrollaron los mapas de sitios y fueron subidos. 
+
+Bloqueantes Generales:
+- Falta de tiempo y agotamiento.
+- Dia de clases.
   </details>
 
   <details>
     <summary>Fecha: 28/04/2024</summary>
+
+Tareas generales desarrolladas en el día:
+- Se desarrollo la Review y Retrospective con todo el equipo.
   </details>
 </details>
