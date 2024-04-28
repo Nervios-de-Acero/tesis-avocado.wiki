@@ -40,6 +40,17 @@
 
   <details>
     <summary>Fecha: 17/04/2024</summary>
+ 
+------------------------------------------------ 
+ Hernan
+
+- Repasé la estructura del backend y la organización del repositorio.
+- Repasé el formato de las HU y las task. 
+
+Bloqueantes:
+- Cansancio y falta de tiempo.
+
+------------------------------------------------
   </details>
 
   <details>
