@@ -41,16 +41,20 @@
   <details>
     <summary>Fecha: 17/04/2024</summary>
  
------------------------------------------------- 
- Hernan
+Tareas realizadas en el día:
 
-- Repasé la estructura del backend y la organización del repositorio.
-- Repasé el formato de las HU y las task. 
+- Repaso de la estructura del backend.
+- Repaso de formato de HU y tasks.
+- Se comenzaron a redactar las épicas/HU/tasks asignadas
+- Se les dio ayuda a otros miembros del equipo para avanzar en sus tareas.
 
 Bloqueantes:
-- Cansancio y falta de tiempo.
+- Falta de tiempo, agotamiento del equipo.
+- Compromisos personales previos.
+- Estudio de otras materias.
 
-------------------------------------------------
+
+
   </details>
 
   <details>
