@@ -88,6 +88,7 @@ Bloqueantes Generales:
   <details>
     <summary>Fecha: 22/04/2024</summary>
 Tareas generales desarrolladas en el día:
+
 - Se continuaron desarrollando y revisando las Issues.
 
 
