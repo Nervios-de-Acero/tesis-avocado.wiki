@@ -73,6 +73,13 @@ Bloqueantes Generales:
 
   <details>
     <summary>Fecha: 19/04/2024</summary>
+Tareas generales desarrolladas en el día:
+- Se subieron los avances en documentación al repo.
+- Se continuaron desarrollando y revisando las tasks.
+
+
+Bloqueantes Generales:
+- Falta de tiempo y agotamiento del equipo. 
   </details>
 </details>
 <details>
