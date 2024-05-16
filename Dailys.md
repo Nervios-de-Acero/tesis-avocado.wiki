@@ -185,7 +185,7 @@ Tareas generales desarrolladas en el día:
   </details>
 </details>
 
-# Sprint 1
+# SPRINT 1
 <details>
   <summary>Semana 1</summary>
 
