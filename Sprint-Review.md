@@ -14,15 +14,21 @@
 
 # Sprint 1
 ###       Incremento terminado: 
+- Se reestructuró la BD y se refactorizaron algunos procedimientos. Además se crearon otros.
+- Se pudo implementar correctamente el login y registro en el frontend con validaciones.
+- Se logró incorporar el feed con todas las recetas y la vista detallada de las mismas.
+- Se hizo el maquetado de todas las vistas diseñadas.
+- Se implementaron los endpoints para crear, modificar y listar recetas.
+- Se implementaron los endpoints para crear, modificar y listar productos.
+- Se integró la pasarela de pago con paypal.
 
-###      Impedimentos y soluciones:  
 
-###        Recogida de información: 
+###      Impedimentos:  
+- Tiempo muy acotado para desarrollar una aplicación web entera.
+- Hubo una modificación muy grande en las funcionalidades de la aplicación respecto a la idea original debido a los criterios de evaluación.
+- El proyecto tenía demasiadas tareas para pocas personas.
+- No todos los miembros dominaban la totalidad de las tecnologías utilizadas.
 
 
 # Sprint 2
-###       Incremento terminado: 
 
-###      Impedimentos y soluciones:  
-
-###        Recogida de información: 
