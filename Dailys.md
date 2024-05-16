@@ -184,3 +184,117 @@ Tareas generales desarrolladas en el día:
 - Se desarrollo la Review y Retrospective con todo el equipo.
   </details>
 </details>
+
+# Sprint 1
+<details>
+  <summary>Semana 1</summary>
+
+  <details>
+    <summary>29/04 (Lunes)</summary>
+    - **Reunión de equipo para distribuir tareas**
+    - Distribución inicial de tareas entre los miembros del equipo.
+  </details>
+
+  <details>
+    <summary>30/04 (Martes)</summary>
+    - **Reunión diaria para codear en conjunto y evacuar dudas**
+      - Front: Inicio del desarrollo de la vista Feed y navbar.
+      - Back: Inicio del desarrollo de endpoints para agregar receta y crear producto.
+      - BD: Inicio del desarrollo de `sp_crearReceta` y `sp_crearProducto`.
+  </details>
+
+  <details>
+    <summary>01/05 (Miércoles)</summary>
+    - Día no hábil.
+  </details>
+
+  <details>
+    <summary>02/05 (Jueves)</summary>
+    - **Reunión diaria para codear en conjunto y evacuar dudas**
+      - Front: Continuación de la vista Feed y navbar.
+      - Back: Desarrollo de endpoints para modificar receta y modificar producto.
+      - BD: Desarrollo de `sp_actualizarReceta` y `sp_actualizarProducto`.
+  </details>
+
+  <details>
+    <summary>03/05 (Viernes)</summary>
+    - **Reunión diaria para codear en conjunto y evacuar dudas**
+      - Front: Inicio de la vista de recetas.
+      - Back: Desarrollo de endpoints para eliminar receta y eliminar producto.
+      - BD: Desarrollo de `sp_eliminarRecetaProducto` y `sp_getRecetasAdmin`.
+  </details>
+
+</details>
+
+<details>
+  <summary>Semana 2</summary>
+
+  <details>
+    <summary>06/05 (Lunes)</summary>
+    - **Reunión diaria para codear en conjunto y evacuar dudas**
+      - Front: Continuación de la vista de recetas y vista detallada de recetas.
+      - Back: Desarrollo de endpoints para get recetas y get productos.
+      - BD: Desarrollo de `sp_getReceta` y `sp_getProductos`.
+  </details>
+
+  <details>
+    <summary>07/05 (Martes)</summary>
+    - **Reunión diaria para codear en conjunto y evacuar dudas**
+      - Front: Inicio de la vista de suscripciones.
+      - Back: Desarrollo de endpoint para modificar contraseña.
+      - BD: Desarrollo de `sp_actualizarPerfil`.
+  </details>
+
+  <details>
+    <summary>08/05 (Miércoles)</summary>
+    - **Reunión diaria para codear en conjunto y evacuar dudas**
+      - Front: Continuación de la vista de suscripciones.
+      - Back: Desarrollo de endpoint para login y registro.
+      - BD: Desarrollo de `sp_iniciarSesion` y `sp_registro`.
+  </details>
+
+  <details>
+    <summary>09/05 (Jueves)</summary>
+    - **Reunión diaria para codear en conjunto y evacuar dudas**
+      - Front: Inicio de la pasarela de pago.
+      - Back: Desarrollo de endpoints para vista de productos y vista de recetas.
+      - BD: Desarrollo de `sp_getRecetasFeed` y `sp_getRecetasUsuario`.
+  </details>
+
+  <details>
+    <summary>10/05 (Viernes)</summary>
+    - **Reunión diaria para codear en conjunto y evacuar dudas**
+      - Front: Continuación de la pasarela de pago y corrección de errores.
+      - Back: Resolución de conflictos entre ramas de git.
+      - BD: Revisión y corrección de procedimientos almacenados según pruebas.
+  </details>
+
+</details>
+
+<details>
+  <summary>Semana 3</summary>
+
+  <details>
+    <summary>13/05 (Lunes)</summary>
+    - **Reunión de refinamiento**
+      - Evaluación de tareas completadas y ajustes necesarios.
+      - Asignación de tareas pendientes y revisión de bloqueantes.
+  </details>
+
+  <details>
+    <summary>14/05 (Martes)</summary>
+    - **Reunión diaria para codear en conjunto y evacuar dudas**
+      - Front: Inicio de la vista de login y registro.
+      - Back: Implementación de cambios y retoques de último momento.
+      - BD: Optimización de procedimientos almacenados y resolución de problemas emergentes.
+  </details>
+
+  <details>
+    <summary>15/05 (Miércoles)</summary>
+    - **Reunión diaria para codear en conjunto y evacuar dudas**
+      - Front: Finalización de la vista de login y registro.
+      - Back: Resolución de cualquier bloqueo y finalización de endpoints.
+      - BD: Pruebas finales de todos los procedimientos almacenados y ajustes finales.
+  </details>
+
+</details>
