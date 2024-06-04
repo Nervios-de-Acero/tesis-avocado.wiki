@@ -48,9 +48,16 @@ Una vez puesto en marcha el Sprint 2, el equipo completo se reunió para definir
 
 Se dejó definido los días y horarios para las reuniones de acuerdo a la disponibilidad de cada integrante del grupo. Se marcó la fecha de finalización. Se creo un nuevo repositorio (Avocado-Android) para la aplicación mobile, el equipo se dividió según las funcionalidades que faltaban mejorar en la aplicación, mejoras en la maquetación de las activities, mejoras en la documentación (IEEE 830, diagramas y correcciones del sprint 1).
 
-Se hizo un repaso de la retrospective
-Se repasaron las funcionalidades y área (Android, Backend, Testing) principales en las que se dividirá el equipo y se le preguntó a cada uno a qué área debería dedicarse.
-Se comenzaron a desglosar tareas por cada funcionalidad.
+Se hizo un repaso de las mejoras que se deben hacer en el proyecto mobile
+Se hizo un recuento de las tareas pendientes de las distintas áreas
+Se decidió reutilizar el backend creado junto al proyecto mobile
+Los miembros del equipo se repartieron en distintas áreas: Mobile, backend y base de datos, frontend, testing y documentación
+Se definieron prioridades para las tareas
+Se decidió replicar el proyecto web en versión mobile, agregando una pantalla que permita visualizar los productos y ofrecer la posibilidad de dirigirse al sitio web a continuar con la compra
+
 
 * Pasos a seguir:
-* * Terminar de enumerar y repartir tareas
+* * Los equipos definirán las tareas y requerimientos
+* * Se deberá hacer una copia del repositorio del proyecto mobile y backend dentro de la organización
+* * Se modificará el backend para que apunte a la nueva base de datos y se adaptará a los nuevos procedimientos almacenados
+
