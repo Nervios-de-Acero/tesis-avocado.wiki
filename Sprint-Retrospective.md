@@ -41,3 +41,18 @@
 * Intentar reducir la carga de trabajo teórico para darle más tiempo al desarrollo.
 * Definir prioridades y refinarlas en las reuniones de los lunes
 * Prestar atención a los flujos de la aplicación para entender qué se necesita con más urgencia.
+
+# Sprint 2
+## Retrospective:
+#### ¿Qué funcionó?
+* No hubo funcionamiento.
+
+#### ¿Qué no funcionó?
+* Los trabajos teóricos nos quitaron tiempo para codear, y al final una persona tuvo que quedar a cargo de ellos, por lo que hubo menos gente para codear.
+* Faltó organización. Faltó definir prioridades desde el principio. En el apuro se mezclaron mucho las cosas.
+* Tuvimos que hacer un cambio muy grande en las funcionalidades, eso desestabilizó al equipo ya que hubo que adaptar tanto la documentación como el backend que se habían trabajado en el sprint 0.
+* Se perdió todo lo mejorado en el sprint 1.
+
+#### Mejoras:
+* No hubo mejoras.
+
