@@ -26,7 +26,31 @@ Se repasaron las tareas realizadas hasta el momento.
 
 ### :date: 29/04 al 13/05
 
+Una vez puesto en marcha el Sprint 1, el equipo completo se reunió para definir lo que se va a realizar durante el mismo, la actualización de la documentación, creacion del repositorio para la app y seguir actualizando el backend.
+
+Se dejó definido los días y horarios para las reuniones de acuerdo a la disponibilidad de cada integrante del grupo. Se marcó la fecha de finalización. Se creo un nuevo repositorio (Avocado-Frontend) para el Frontend de la aplicación Web, el equipo se dividió según sus fortalezas y conocimientos, equipo Backend, equipo Base de Datos y equipo Frontend para trabajar. 
+
+Se hizo un repaso de la retrospective
+Se repasaron las áreas principales en las que se dividirá el equipo y se le preguntó a cada uno a qué área debería dedicarse.
+Se comenzaron a desglosar tareas por cada área.
+El grupo revisó las rúbricas y aplicó un cambio sustancial en el concepto del trabajo, que implicó otro nuevo desglose de nuevos requerimientos.
+
+* Pasos a seguir:
+* * Reclutar nuevos integrantes que hagan apoyo en el área de código. (No logramos reclutar a nadie)
+* * Terminar de enumerar y repartir tareas
+
 
 # Sprint 2
 
 ### :date: 20/05 al 03/06
+
+Una vez puesto en marcha el Sprint 2, el equipo completo se reunió para definir lo que se va a realizar durante el mismo, el incremento del app mobile, mejoras en su funcionamiento y lograr hacer funcionar cosas que no se lograron.
+
+Se dejó definido los días y horarios para las reuniones de acuerdo a la disponibilidad de cada integrante del grupo. Se marcó la fecha de finalización. Se creo un nuevo repositorio (Avocado-Android) para la aplicación mobile, el equipo se dividió según las funcionalidades que faltaban mejorar en la aplicación, mejoras en la maquetación de las activities, mejoras en la documentación (IEEE 830, diagramas y correcciones del sprint 1).
+
+Se hizo un repaso de la retrospective
+Se repasaron las funcionalidades y área (Android, Backend, Testing) principales en las que se dividirá el equipo y se le preguntó a cada uno a qué área debería dedicarse.
+Se comenzaron a desglosar tareas por cada funcionalidad.
+
+* Pasos a seguir:
+* * Terminar de enumerar y repartir tareas
