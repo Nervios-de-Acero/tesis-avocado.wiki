@@ -298,3 +298,65 @@ Tareas generales desarrolladas en el día:
   </details>
 
 </details>
+
+# SPRINT 1
+<details>
+  <summary>Semana 1</summary>
+  <details>
+    <summary>20/05 (Lunes)</summary>
+    - **Reunión diaria para codear en conjunto y evacuar dudas**
+      - Frontend (Android): Adaptación del login para guardar token y su utilización en toda la app. Unificación de mensajes de error. Modificación de usuario. Eliminación de la actividad de favoritos, redirigiendo directamente a la edición. Implementación de imagen predeterminada en la modificación de usuario. 
+      - Backend: Despliegue del backend en Vercel para evitar conexiones a localhost. Finalización de la vista de login e integración de lógica restante.
+  </details>
+  <details>
+    <summary>21/05 (Martes)</summary>
+    - **Reunión diaria para codear en conjunto y evacuar dudas**
+      - Frontend (Android): Modificación de la creación de receta para pegar una URL en lugar de subir imagen. Corrección de bugs de direccionamiento de actividades. Agregado de foto en la pantalla "Sobre nosotros". Creación de pantalla para mostrar productos y botón para redirigir al usuario al sitio web para compras. Eliminación del botón de favoritos de las cards y del navbar. 
+      - Backend: Revisión del endpoint "Crear receta". Modificación del endpoint para modificar imagen para aceptar URL. Revisión y adaptación de los endpoints antiguos.
+  </details>
+  <details>
+    <summary>22/05 (Miércoles)</summary>
+    - **Reunión diaria para codear en conjunto y evacuar dudas**
+      - Frontend (Android): Continuación de tareas pendientes según necesidad. 
+      - Backend: Continuación de tareas pendientes según necesidad.
+    - **Actualización de documentación**
+      - Actualización del DER y modelo relacional (web y mobile). Subida de casos de uso para web (generación de casos de mobile). Actualización del documento IEEE830. Creación de mapas de sitio (web y mobile). Creación de lista con endpoints. Incorporación de aspectos tecnológicos y de emprendimiento.
+  </details>
+</details>
+<details>
+  <summary>Semana 2</summary>
+  <details>
+    <summary>27/05 (Lunes)</summary>
+    - **Reunión diaria para codear en conjunto y evacuar dudas**
+      - Frontend (Android): Continuación de tareas pendientes según necesidad.
+      - Backend: Continuación de tareas pendientes según necesidad.
+    - **Actualización de documentación**
+      - Continuación de tareas pendientes según necesidad.
+  </details>
+  <details>
+    <summary>28/05 (Martes)</summary>
+    - **Reunión diaria para codear en conjunto y evacuar dudas**
+      - Frontend (Android): Continuación de tareas pendientes según necesidad.
+      - Backend: Continuación de tareas pendientes según necesidad.
+    - **Actualización de documentación**
+      - Continuación de tareas pendientes según necesidad.
+  </details>
+  <details>
+    <summary>29/05 (Miércoles)</summary>
+    - **Reunión diaria para codear en conjunto y evacuar dudas**
+      - Frontend (Android): Continuación de tareas pendientes según necesidad.
+      - Backend: Continuación de tareas pendientes según necesidad.
+    - **Actualización de documentación**
+      - Continuación de tareas pendientes según necesidad.
+  </details>
+</details>
+<details>
+  <summary>Semana 3</summary>
+  <details>
+    <summary>03/06 (Lunes)</summary>
+    - **Reunión de refinamiento**
+      - Evaluación de tareas completadas y ajustes necesarios.
+    - **Actualización de documentación**
+      - Finalización y revisión de toda la documentación pendiente, correcciones, cierre de Sprint 02, completar la wiki.
+  </details>
+</details>
