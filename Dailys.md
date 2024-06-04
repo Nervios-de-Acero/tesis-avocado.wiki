@@ -299,7 +299,7 @@ Tareas generales desarrolladas en el día:
 
 </details>
 
-# SPRINT 1
+# SPRINT 2
 <details>
   <summary>Semana 1</summary>
   <details>
@@ -322,6 +322,22 @@ Tareas generales desarrolladas en el día:
     - **Actualización de documentación**
       - Actualización del DER y modelo relacional (web y mobile). Subida de casos de uso para web (generación de casos de mobile). Actualización del documento IEEE830. Creación de mapas de sitio (web y mobile). Creación de lista con endpoints. Incorporación de aspectos tecnológicos y de emprendimiento.
   </details>
+  <details>
+    <summary>23/05 (Jueves)</summary>
+    - **Reunión diaria para codear en conjunto y evacuar dudas**
+      - Frontend (Android): Continuación de tareas pendientes según necesidad. 
+      - Backend: Continuación de tareas pendientes según necesidad.
+    - **Actualización de documentación**
+      - Continuación de tareas pendientes según necesidad.
+  </details>
+  <details>
+    <summary>24/05 (Viernes)</summary>
+    - **Reunión diaria para codear en conjunto y evacuar dudas**
+      - Frontend (Android): Continuación de tareas pendientes según necesidad. 
+      - Backend: Continuación de tareas pendientes según necesidad.
+    - **Actualización de documentación**
+      - Continuación de tareas pendientes según necesidad.
+  </details>
 </details>
 <details>
   <summary>Semana 2</summary>
@@ -343,6 +359,22 @@ Tareas generales desarrolladas en el día:
   </details>
   <details>
     <summary>29/05 (Miércoles)</summary>
+    - **Reunión diaria para codear en conjunto y evacuar dudas**
+      - Frontend (Android): Continuación de tareas pendientes según necesidad.
+      - Backend: Continuación de tareas pendientes según necesidad.
+    - **Actualización de documentación**
+      - Continuación de tareas pendientes según necesidad.
+  </details>
+  <details>
+    <summary>30/05 (Jueves)</summary>
+    - **Reunión diaria para codear en conjunto y evacuar dudas**
+      - Frontend (Android): Continuación de tareas pendientes según necesidad.
+      - Backend: Continuación de tareas pendientes según necesidad.
+    - **Actualización de documentación**
+      - Continuación de tareas pendientes según necesidad.
+  </details>
+  <details>
+    <summary>31/05 (Viernes)</summary>
     - **Reunión diaria para codear en conjunto y evacuar dudas**
       - Frontend (Android): Continuación de tareas pendientes según necesidad.
       - Backend: Continuación de tareas pendientes según necesidad.
