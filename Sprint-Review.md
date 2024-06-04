@@ -31,4 +31,10 @@
 
 
 # Sprint 2
+###       Incremento terminado: 
+- Se mejoraron algunas funcionalidades ya implementadas cuando se creó la app como Buscar recetas en el feed, mensajes de error en iniciar sesion y registrarse.
+- Se creo una activitie para redireccionar la app android a la web.
 
+###      Impedimentos:  
+- Limitaciones técnicas en cuanto al conocimiento del lenguaje Java, ningún miembro del equipo tiene conocimientos sólidos.
+- No todos los miembros dominaban la totalidad de las tecnologías utilizadas.
