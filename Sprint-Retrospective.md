@@ -46,6 +46,7 @@
 ## Retrospective:
 #### ¿Qué funcionó?
 * Se mejoro el backend de la app andorid, se moraron funcionalidades que anteriormente no se habían logrado.
+* La división de roles y trabajo en cuanto a conocimiento en relación a las tecnologías que se manejaron y tareas (backend, maquetación, testing, documentación) ayudaron bastante a desenvolvernos más fácilmente en nuestras tareas.
 
 #### ¿Qué no funcionó?
 * Los trabajos teóricos nos quitaron tiempo para codear, y al final una persona tuvo que quedar a cargo de ellos, por lo que hubo menos gente para codear.
