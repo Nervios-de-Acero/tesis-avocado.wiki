@@ -32,7 +32,7 @@
 
 # Sprint 2
 ###       Incremento terminado: 
-- Se mejoraron algunas funcionalidades ya implementadas cuando se creó la app como Buscar recetas en el feed, mensajes de error en iniciar sesion y registrarse.
+- Se mejoraron algunas funcionalidades ya implementadas cuando se creó la app como Buscar recetas en el feed, mensajes de error en iniciar sesion y registrarse, modificar recetas que no funcionaba, modificar perfil, utilizar imagenes.
 - Se creo una activitie para redireccionar la app android a la web.
 
 ###      Impedimentos:  
