@@ -45,7 +45,7 @@
 # Sprint 2
 ## Retrospective:
 #### ¿Qué funcionó?
-* No hubo funcionamiento.
+* Se mejoro el backend de la app andorid, se moraron funcionalidades que anteriormente no se habían logrado.
 
 #### ¿Qué no funcionó?
 * Los trabajos teóricos nos quitaron tiempo para codear, y al final una persona tuvo que quedar a cargo de ellos, por lo que hubo menos gente para codear.
@@ -54,5 +54,5 @@
 * Se perdió todo lo mejorado en el sprint 1.
 
 #### Mejoras:
-* No hubo mejoras.
+* Se mejoraron funcionalidades de la app que no funcionaban en la entrega anterior.
 
