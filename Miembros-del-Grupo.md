@@ -1,8 +1,8 @@
-- [Aylen Gil](https://github.com/Loreaylen) - Scrum Master
-- [Yanina Unrein](https://github.com/Yanina-Unrein) - Dev
-- [Florencia Ríos](https://github.com/FlorenciaItati) - Dev
-- [Uriel Díaz](https://github.com/Uriel-98) - Dev
-- [Hernán Torres](https://github.com/HernanRT) - Dev
-- [Gastón Scattarella](https://github.com/GastonSca) - Dev
-- [Tayhana Villarreal](https://github.com/TayVillarreal) - Dev
-- [Uriel Rochetti](https://github.com/RochettiUriel)- Dev 
+- [Aylen Gil](https://github.com/Loreaylen) - Scrum Master, Dev FullStack, Base de Datos
+- [Yanina Unrein](https://github.com/Yanina-Unrein) - Dev FullStack
+- [Florencia Ríos](https://github.com/FlorenciaItati) - Dev Frontend, Documentación
+- [Uriel Díaz](https://github.com/Uriel-98) - Dev FullStack , Documentación
+- [Hernán Torres](https://github.com/HernanRT) - Dev Backend, Testing
+- [Gastón Scattarella](https://github.com/GastonSca) - Dev Frontend, Documentación
+- [Tayhana Villarreal](https://github.com/TayVillarreal) - Dev Frontend
+- [Uriel Rochetti](https://github.com/RochettiUriel)- Dev Backend
